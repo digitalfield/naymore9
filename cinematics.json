@@ -1,0 +1,167 @@
+{
+  "intro": [
+    [
+      "2187 / OUTER COLONIAL TERRITORY",
+      "Twenty-three days without a response.",
+      "space"
+    ],
+    [
+      "MV NEPTUNE",
+      "ADA: I am receiving life-sign telemetry. The timestamps are fourteen years old.",
+      "ship"
+    ],
+    [
+      "INCOMING TRANSMISSION",
+      "[AUDIO: A woman singing faintly through the communications channel.]",
+      "signal"
+    ],
+    [
+      "DOCKING BAY 04",
+      "Docking clearance granted. Please disregard any subsequent requests to leave.",
+      "dock"
+    ],
+    [
+      "NAYMORE STATION 9",
+      "Some things were never meant to survive.",
+      "title"
+    ]
+  ],
+  "endings": {
+    "hope": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "A LIFE OF HER OWN / THE WHISTLEBLOWER",
+        "MIMI watches the station recede. Shane’s archive reaches independent receivers.",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ],
+    "life": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "A LIFE OF HER OWN",
+        "MIMI: When we reach a world with rain, will you open the window?",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ],
+    "last": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "THE LAST MEMORY",
+        "MIMI: Thank you for letting me be me.",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ],
+    "came_back": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "SOMETHING CAME BACK",
+        "MIMI: You experience loneliness because you believe you are separate.",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ],
+    "ascension": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "ASCENSION",
+        "The stars disappear. Everyone you have ever missed is waiting. Nobody can leave.",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ],
+    "isolation": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "TOTAL ISOLATION",
+        "The station vanishes from the sensors. The corporate channel reports a routine equipment failure.",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ],
+    "forgotten": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "FORGOTTEN",
+        "MIMI: Welcome aboard. Have we met?",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ],
+    "whistle": [
+      [
+        "FINAL TRANSMISSION",
+        "[AUDIO: The communications channel falls silent.]",
+        "signal"
+      ],
+      [
+        "THE WHISTLEBLOWER",
+        "The archive is transmitted. Other stations bear identical research codes.",
+        "space"
+      ],
+      [
+        "NAYMORE STATION 9",
+        "End of recovery operation.",
+        "title"
+      ]
+    ]
+  }
+}
